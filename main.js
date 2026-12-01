@@ -11,12 +11,15 @@
     window.addEventListener('resize', sync);
   }
 
-  /* 2. 真名解放（桌面 hover 由 CSS 负责，点击/触摸走这里） */
+  /* 2. 真名解放（桌面 hover 由 CSS 负责，点击/触摸走这里；同时换立绘） */
   const truename = document.getElementById('truename');
+  const portraitAlt = document.querySelector('.portrait__img--alt');
   if (truename) {
     truename.addEventListener('click', () => {
       const on = truename.getAttribute('aria-pressed') === 'true';
       truename.setAttribute('aria-pressed', on ? 'false' : 'true');
+      document.body.classList.toggle('is-revealed', !on);
+      if (portraitAlt) portraitAlt.style.opacity = on ? '' : '1';
     });
   }
 

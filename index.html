@@ -27,6 +27,7 @@
       <a href="#culture">文化</a>
       <a href="#fall">征服</a>
       <a href="#legacy">遗产</a>
+      <a href="#forms">灵基</a>
     </nav>
   </div>
 </header>
@@ -36,37 +37,61 @@
   <!-- ============ 首屏：Fate 英灵 ============ -->
   <section class="hero" id="hero">
     <div class="hero__bg" aria-hidden="true"></div>
+    <div class="hero__amb" aria-hidden="true"></div>
 
     <div class="hero__inner">
-      <p class="eyebrow">
-        <span class="eyebrow__line" aria-hidden="true"></span>
-        <span class="eyebrow__text">PRETENDER<span class="eyebrow__cn">身披角色者</span></span>
-      </p>
 
-      <p class="stars" aria-label="稀有度：五星">★★★★★</p>
+      <div class="hero__head">
+        <p class="eyebrow">
+          <span class="eyebrow__line" aria-hidden="true"></span>
+          <span class="eyebrow__text">PRETENDER<span class="eyebrow__cn">身披角色者</span></span>
+        </p>
 
-      <h1 class="hero__title">特诺奇蒂特兰</h1>
-      <p class="hero__latin">TENOCHTITLAN</p>
-      <p class="hero__kana">テノチティトラン</p>
+        <p class="stars" aria-label="稀有度：五星">★★★★★</p>
 
-      <button class="truename" id="truename" type="button" aria-pressed="false" aria-controls="truename-value">
-        <span class="truename__label">真名解放</span>
-        <span class="truename__value" id="truename-value">特拉洛克（Tlaloc）</span>
-        <span class="truename__caret" aria-hidden="true">▸</span>
-      </button>
+        <h1 class="hero__title">特诺奇蒂特兰</h1>
+        <p class="hero__latin">TENOCHTITLAN</p>
+        <p class="hero__kana">テノチティトラン</p>
 
-      <div class="hero__quote">
-        <p>湖上有城，城即神明。</p>
-        <p>她被焚毁过一次。于是在异闻带的雨里，她披上两位神的外衣，重新站了起来。</p>
+        <button class="truename" id="truename" type="button" aria-pressed="false" aria-controls="truename-value">
+          <span class="truename__label">真名解放</span>
+          <span class="truename__value" id="truename-value">特拉洛克（Tlaloc）</span>
+          <span class="truename__caret" aria-hidden="true">▸</span>
+        </button>
       </div>
 
-      <dl class="profile">
-        <div><dt>真名</dt><dd>特拉洛克 Tlaloc</dd></div>
-        <div><dt>职阶</dt><dd>Pretender</dd></div>
-        <div><dt>稀有度</dt><dd class="profile__stars">★★★★★</dd></div>
-        <div><dt>出典</dt><dd>FGO 第2部 第7章<br>ナウイ・ミクトラン</dd></div>
-        <div class="profile__wide"><dt>守护神</dt><dd>威齐洛波契特里 · 特拉洛克</dd></div>
-      </dl>
+      <figure class="portrait">
+        <span class="portrait__glow" aria-hidden="true"></span>
+        <div class="portrait__frame">
+          <img class="portrait__img portrait__img--base"
+               src="assets/images/servant-tenochtitlan.webp"
+               alt="特诺奇蒂特兰（Pretender）第一灵基立绘：丛林中的持枪身影"
+               width="1200" height="1697" fetchpriority="high" decoding="async">
+          <img class="portrait__img portrait__img--alt"
+               src="assets/images/servant-tenochtitlan-summer.webp"
+               alt="特诺奇蒂特兰（Pretender）真名解放后的立绘"
+               width="1200" height="1680">
+        </div>
+        <figcaption class="portrait__cap">
+          <span class="portrait__cap-k">PRETENDER</span>特诺奇蒂特兰
+        </figcaption>
+      </figure>
+
+      <div class="hero__body">
+        <div class="hero__quote">
+          <p>湖上有城，城即神明。</p>
+          <p>她被焚毁过一次。于是在异闻带的雨里，她披上两位神的外衣，重新站了起来。</p>
+        </div>
+
+        <dl class="profile">
+          <div><dt>真名</dt><dd>特拉洛克 Tlaloc</dd></div>
+          <div><dt>职阶</dt><dd>Pretender</dd></div>
+          <div><dt>稀有度</dt><dd class="profile__stars">★★★★★</dd></div>
+          <div><dt>出典</dt><dd>FGO 第2部 第7章<br>ナウイ・ミクトラン</dd></div>
+          <div class="profile__wide"><dt>守护神</dt><dd>威齐洛波契特里 · 特拉洛克</dd></div>
+        </dl>
+      </div>
+
     </div>
 
     <svg class="greca" viewBox="0 0 160 12" preserveAspectRatio="none" aria-hidden="true" focusable="false">
@@ -155,11 +180,45 @@
     </div>
   </section>
 
+  <!-- ============ 灵基一览（附录） ============ -->
+  <section class="forms" id="forms">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="sec-head__kicker">SERVANT FORMS</p>
+        <h2>灵基一览</h2>
+        <p class="sec-head__lede">同一座城，几种面貌。首屏是第一灵基；点开「真名解放」会换成第二灵基，下面再补两张。</p>
+      </header>
+
+      <ul class="forms__grid">
+        <li class="formcard reveal">
+          <figure>
+            <img src="assets/images/servant-tenochtitlan-summer.webp" alt="特诺奇蒂特兰第二灵基立绘" width="1200" height="1680" loading="lazy" decoding="async">
+            <figcaption><span>02</span>第二灵基 · 真名解放</figcaption>
+          </figure>
+        </li>
+        <li class="formcard reveal">
+          <figure>
+            <img src="assets/images/form-maid.webp" alt="特诺奇蒂特兰的灵衣插画" width="760" height="1125" loading="lazy" decoding="async">
+            <figcaption><span>03</span>灵衣 · 另一副日常</figcaption>
+          </figure>
+        </li>
+        <li class="formcard reveal">
+          <figure>
+            <img src="assets/images/form-chibi.webp" alt="特诺奇蒂特兰夏日 Q 版插画" width="760" height="760" loading="lazy" decoding="async">
+            <figcaption><span>04</span>夏日 · Q 版</figcaption>
+          </figure>
+        </li>
+      </ul>
+
+      <p class="forms__note reveal">插画由站主提供，版权归原作者，本页仅作非商业展示；其中一张保留原作者水印，未作裁剪。</p>
+    </div>
+  </section>
+
 </main>
 
 <footer class="foot">
   <p class="foot__line">特诺奇蒂特兰 · Tenochtitlan —— 神都的梦，与湖上之城的史实。</p>
-  <p class="foot__note">首屏为《Fate/Grand Order》爱好者向二创演绎，相关设定与角色版权归 TYPE-MOON / Lasengle 所有；本页为个人非商业页面，与官方无关。历史部分依据通行的阿兹特克史叙述整理。</p>
+  <p class="foot__note">首屏为《Fate/Grand Order》爱好者向二创演绎，相关设定与角色版权归 TYPE-MOON / Lasengle 所有；插画版权归原作者。本页为个人非商业页面，与官方无关。历史部分依据通行的阿兹特克史叙述整理。</p>
   <p class="foot__meta">© <span id="year">2026</span> sichil</p>
 </footer>
 
