@@ -1,0 +1,8 @@
+# 本地预览 / 临时文件
+_preview/
+_shot*.html
+
+# 系统
+Thumbs.db
+.DS_Store
+desktop.ini

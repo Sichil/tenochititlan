@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>特诺奇蒂特兰 Tenochtitlan · 神都与湖上之城</title>
+<meta name="description" content="Fate/Grand Order 中那位自称特诺奇蒂特兰的 Pretender，与 1325—1521 年间真实存在于特斯科科湖上的阿兹特克首都。">
+<meta name="theme-color" content="#060a0b">
+<meta property="og:type" content="website">
+<meta property="og:title" content="特诺奇蒂特兰 Tenochtitlan · 神都与湖上之城">
+<meta property="og:description" content="湖上有城，城即神明。神都的梦，与湖上之城的史实。">
+<meta property="og:image" content="https://sichil.github.io/tenochititlan/assets/images/og-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23060a0b'/%3E%3Cpath d='M16 6l10 10-10 10L6 16z' fill='%23c9a227'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip" href="#history">跳到历史部分</a>
+
+<header class="topbar" id="topbar">
+  <div class="topbar__inner">
+    <a class="brand" href="#hero"><span class="brand__mark" aria-hidden="true">◆</span>特诺奇蒂特兰</a>
+    <nav class="nav" aria-label="页面导航">
+      <a href="#intro">历史</a>
+      <a href="#layout">城市布局</a>
+      <a href="#culture">文化</a>
+      <a href="#fall">征服</a>
+      <a href="#legacy">遗产</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ 首屏：Fate 英灵 ============ -->
+  <section class="hero" id="hero">
+    <div class="hero__bg" aria-hidden="true"></div>
+
+    <div class="hero__inner">
+      <p class="eyebrow">
+        <span class="eyebrow__line" aria-hidden="true"></span>
+        <span class="eyebrow__text">PRETENDER<span class="eyebrow__cn">身披角色者</span></span>
+      </p>
+
+      <p class="stars" aria-label="稀有度：五星">★★★★★</p>
+
+      <h1 class="hero__title">特诺奇蒂特兰</h1>
+      <p class="hero__latin">TENOCHTITLAN</p>
+      <p class="hero__kana">テノチティトラン</p>
+
+      <button class="truename" id="truename" type="button" aria-pressed="false" aria-controls="truename-value">
+        <span class="truename__label">真名解放</span>
+        <span class="truename__value" id="truename-value">特拉洛克（Tlaloc）</span>
+        <span class="truename__caret" aria-hidden="true">▸</span>
+      </button>
+
+      <div class="hero__quote">
+        <p>湖上有城，城即神明。</p>
+        <p>她被焚毁过一次。于是在异闻带的雨里，她披上两位神的外衣，重新站了起来。</p>
+      </div>
+
+      <dl class="profile">
+        <div><dt>真名</dt><dd>特拉洛克 Tlaloc</dd></div>
+        <div><dt>职阶</dt><dd>Pretender</dd></div>
+        <div><dt>稀有度</dt><dd class="profile__stars">★★★★★</dd></div>
+        <div><dt>出典</dt><dd>FGO 第2部 第7章<br>ナウイ・ミクトラン</dd></div>
+        <div class="profile__wide"><dt>守护神</dt><dd>威齐洛波契特里 · 特拉洛克</dd></div>
+      </dl>
+    </div>
+
+    <svg class="greca" viewBox="0 0 160 12" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+      <defs>
+        <pattern id="greca-unit" width="20" height="12" patternUnits="userSpaceOnUse">
+          <path d="M2 9.5 V3 h7 v4.5 h7" fill="none" stroke="currentColor" stroke-width="1.1"></path>
+        </pattern>
+      </defs>
+      <rect width="160" height="12" fill="url(#greca-unit)"></rect>
+    </svg>
+
+    <p class="scrollhint">
+      向下 —— 她守护的那座城，曾真实存在
+      <span class="scrollhint__arrow" aria-hidden="true"></span>
+    </p>
+  </section>
+
+  <!-- ============ 过渡带：英灵 → 历史 ============ -->
+  <section class="transition" id="transition">
+    <div class="transition__bg" aria-hidden="true"></div>
+    <div class="transition__inner">
+      <p class="transition__kicker">梦到这里为止</p>
+      <p class="transition__text">那位英灵所守护的城，在 1325 年的湖心真实地建了起来，又在 1521 年沉进废墟。</p>
+      <a class="cta" href="#history">了解历史上的特诺奇蒂特兰</a>
+    </div>
+  </section>
+
+  <!-- ============ 历史长文 ============ -->
+  <section class="history" id="history">
+    <div class="history__bg" aria-hidden="true"></div>
+
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="sec-head__kicker">HISTORY · 史实</p>
+        <h2>历史上的特诺奇蒂特兰</h2>
+        <p class="sec-head__lede">一座建在湖心的城，用堤道与大陆相连，用运河运送粮食与贡赋，在两百年里长成美洲最大的都市，又在两年里被拆成石料。以下六节只写可考的史实。</p>
+      </header>
+
+      <aside class="note reveal" role="note">
+        <p><strong>虚实对照</strong>：上方首屏是《Fate/Grand Order》的二创演绎 —— 把城市拟作精灵、披上威齐洛波契特里与特拉洛克两柱守护神的外衣、职阶写作 Pretender，稀有度按本页设定标为五星。这些是叙事设定，不是史料。本页与 TYPE-MOON / FGO 官方无关。</p>
+      </aside>
+
+      <article class="card reveal" id="intro">
+        <h3><span class="num">01</span>简介</h3>
+        <p>特诺奇蒂特兰（纳瓦特尔语：Tenōchtitlan），全称墨西哥—特诺奇蒂特兰（Mexico-Tenochtitlan），是墨西加人 —— 也就是通常所说的阿兹特克人 —— 在特斯科科湖湖心岛上建起的都城。传统上把建城之年定在 1325 年，把陷落之日定在 1521 年 8 月 13 日；这两个日期之间，不足两百年。</p>
+        <p>它同时是阿兹特克三方同盟的政治中枢与宗教中心。16 世纪初，城中人口估计在 20 万上下，比同期的伦敦、巴黎都要多，是前哥伦布时期美洲最大的城市。城被水包围，靠三条石砌堤道与陆地相连，日常交通依赖纵横的运河与独木舟，最早的西班牙人把它比作「美洲的威尼斯」。</p>
+        <p>城名的通行解释是「特诺奇（nochtli，仙人掌果实）之地」，取自建城神话中那株托着鹰的仙人掌。今天这座城市整体埋在现代墨西哥城之下，只有大神庙遗址、宪法广场周边的街廓与若干运河残段，还在提示这里曾经是一片水面。</p>
+      </article>
+
+      <article class="card reveal" id="background">
+        <h3><span class="num">02</span>历史背景</h3>
+        <p>墨西加人自称为来自北方「阿兹特兰（Aztlan）」的迁徙者，约在 13 至 14 世纪间进入墨西哥谷地。他们到达得最晚，好地已被占尽，只能退到湖中一处小岛与岸边沼泽；早期还一度向湖西岸阿斯卡波察尔科（Azcapotzalco）的特帕内克人纳贡。传说部族神威齐洛波契特里指示他们：见到鹰立于仙人掌上啄食蛇的地方，就在那里建城。</p>
+        <p>转机出现在 1428 年。伊茨科阿特尔（Itzcoatl）联合特斯科科（Texcoco）与特拉科潘（Tlacopan）击败阿斯卡波察尔科，随后组成「三方同盟」。同盟以特诺奇蒂特兰为主导，向外征贡，把中美洲大片地区变成纳贡网络 —— 它更像一个以威慑与贡赋维系的霸权，而不是行省制帝国。蒙特苏马一世、阿哈雅卡特尔、阿维措特尔几代君主将它推到极盛。</p>
+        <p>1473 年，特诺奇蒂特兰吞并了同在一座岛上的姊妹城特拉特洛尔科（Tlatelolco），后者的巨大市场从此成为全城乃至整个谷地的交易中心。到 1519 年西班牙人抵达时，它是这一地区无可争议的中心。</p>
+      </article>
+
+      <article class="card reveal" id="layout">
+        <h3><span class="num">03</span>城市布局</h3>
+        <p>整座城建立在一座约 13 平方公里的湖心岛上，街区呈规整的棋盘状，被四条主渠分成四个大区（Moyotlan、Teopan、Atzacualco、Cuepopan），每个大区之下再以 calpulli（地缘氏族）为单位组织居住与劳役。</p>
+        <p>城市核心是围墙圈起的仪式区，中央并列着大神庙（Templo Mayor）的双神殿：北侧供奉威齐洛波契特里，南侧供奉特拉洛克 —— 一为战与太阳，一为雨与丰饶。围场内还有蹴球场、头骨架（tzompantli）、鹰屋与祭司学校。金字塔历经多次扩建，每一代君主都在旧建筑外面再包一层。</p>
+        <p>三条石砌堤道通向陆地：北往特佩雅克、西往特拉科潘、南往伊斯塔帕拉帕，堤道中段留有可撤除的木桥，战时可断。饮用水靠两条石槽渡槽从查普尔特佩克（Chapultepec）的泉水引来。农业依赖 chinampa —— 在浅湖中用淤泥与芦苇堆成的人工浮田，一年可收数季。城内夜间以火盆照明，街道有人清扫，这两点让随行的西班牙编年史家相当意外。</p>
+      </article>
+
+      <article class="card reveal" id="culture">
+        <h3><span class="num">04</span>文化与社会</h3>
+        <p>社会自上而下大致分为：tlatoani（统治者）、pipiltin（贵族）、macehualtin（平民）、mayeque（依附农）与 tlacotin（奴隶）。贵族子弟进 Calmecac 学祭司、历法与典籍，平民子弟进 Telpochcalli 学战技 —— 教育对多数人是强制的，这一点在古代世界并不常见。</p>
+        <p>宗教是城市运转的语法。墨西加人相信太阳需要血液才能继续运行，因而战俘献祭成为国家行为；雨神特拉洛克掌管降雨、洪水与冰雹，农业丰歉系于其手。历法有两套并行：365 日的太阳历（18 个月 × 20 日 + 5 个不吉之日）与 260 日的仪式历，两者咬合成 52 年一轮的周期。文字是图画式的，抄本记录了贡赋、族谱与仪式；诗歌被称为「花与歌」。</p>
+        <p>植物学与医学同样发达：1552 年编成的《巴迪亚努斯抄本》用图文记录了大量本地草药。玉米、豆、南瓜、辣椒、可可与番茄的栽培与加工体系，后来直接改写了全世界的餐桌。</p>
+      </article>
+
+      <article class="card reveal" id="fall">
+        <h3><span class="num">05</span>西班牙征服与衰落</h3>
+        <p>1519 年，科尔特斯（Hernán Cortés）在墨西哥湾登陆，一路联合被阿兹特克征贡压迫的城邦 —— 尤其是特拉斯卡拉 —— 获得数万盟军。同年 11 月，蒙特苏马二世将西班牙人迎入城中，随后蒙特苏马被扣为人质，1520 年死于混乱之中。</p>
+        <p>1520 年 6 月 30 日夜，西班牙人在「悲伤之夜」中仓皇退出堤道，损失惨重。真正的转折不是战斗，而是疫病：天花随西班牙人传入，在毫无免疫的人群中暴发，夺走了大量人口，包括继位不久的新王库伊特拉瓦克。指挥系统、赋役体系与粮食生产同时崩塌。</p>
+        <p>1521 年 5 月起，西班牙人围城。十三艘在湖边拆解、再于湖上组装的双桅船控制了水面，堤道被逐段切断，饮水渡槽被毁，城内靠巷战与拆屋设障抵抗了三个月。8 月 13 日，末代君主夸乌特莫克（Cuauhtémoc）在试图渡湖突围时被俘，城随之陷落。此后城市被系统性地拆毁，神庙的石块被用来修建教堂；一个世纪内，墨西哥谷地的人口损失约九成，主因是疫病，暴力与饥荒次之。</p>
+      </article>
+
+      <article class="card reveal" id="legacy">
+        <h3><span class="num">06</span>遗产与影响</h3>
+        <p>现代墨西哥城（Ciudad de México）就压在这座城的废墟上。1978 年，电力工人在宪法广场旁施工时挖出一块巨大的圆形石雕 —— 月亮女神科约尔沙乌基（Coyolxauhqui）的石盘，由此启动了大神庙发掘计划，如今遗址与博物馆已在原地开放。1987 年，「墨西哥城历史中心与霍奇米尔科」被列入世界遗产。</p>
+        <p>霍奇米尔科的 chinampa 浮田与运河至今仍在耕作和通航，是这套湖上农业体系唯一的活标本。纳瓦特尔语也远未消失，今天仍有约 150 万人使用。墨西哥国旗中央那只立于仙人掌上、叼着蛇的鹰，正是建城神谕的图像化。地名同样留了下来：Mexico、Chapultepec、Tacuba、Iztapalapa 都是纳瓦特尔语。</p>
+        <p>更隐形的遗产在语言与食物里：chocolate、tomato、avocado、chili、coyote 这些词都源自纳瓦特尔语。一座在 1521 年被拆平的城市，以这种方式留在了全世界的日常里。</p>
+      </article>
+
+      <p class="backtop reveal"><a href="#hero">↑ 回到首屏</a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <p class="foot__line">特诺奇蒂特兰 · Tenochtitlan —— 神都的梦，与湖上之城的史实。</p>
+  <p class="foot__note">首屏为《Fate/Grand Order》爱好者向二创演绎，相关设定与角色版权归 TYPE-MOON / Lasengle 所有；本页为个人非商业页面，与官方无关。历史部分依据通行的阿兹特克史叙述整理。</p>
+  <p class="foot__meta">© <span id="year">2026</span> sichil</p>
+</footer>
+
+<script src="main.js" defer></script>
+</body>
+</html>
